@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Hariharan!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<main class="page">
+    <section class="hero">
+
+        <p class="eyebrow">A Little Surprise For You ❤️</p>
+
+        <h1>
+            Happy Birthday
+            <span>Hariharan! 🎂</span>
+        </h1>
+
+        <p class="intro">
+            Today is all about celebrating you!
+            May your life be filled with happiness,
+            success, laughter and unforgettable memories.
+        </p>
+
+        <div class="photo-frame">
+            <img src="{{ url_for('static', filename='hariharan.jpg') }}"
+                 alt="Hariharan">
+        </div>
+
+        <button id="surpriseBtn">
+            Open Your Surprise ✨
+        </button>
+
+        <div id="message" class="message">
+            <h2>Wishing You An Amazing Year Ahead! 💙</h2>
+
+            <p>
+                Stay happy, keep smiling and keep achieving
+                your dreams. May every moment bring you joy.
+            </p>
+
+            <p>Have the best birthday ever, Hariharan! 🎉</p>
+
+            <p class="signature">
+                With love, From Your Friend ❤️
+            </p>
+        </div>
+
+        <p class="footer">
+            Made with ❤️ and Python Magic
+        </p>
+
+    </section>
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
